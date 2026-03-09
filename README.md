@@ -2,6 +2,11 @@
 
 A full-stack web application designed to help users easily create, preview, and download professional marriage biodatas. This project allows users to input their personal, family, and professional details to generate beautifully formatted biodata templates.
 
+## Live Demo Link
+* [Vercel Deployment Launch](https://assignment-tawny-eight.vercel.app/)
+
+## GitHub Repository Link
+* [Assignment Repository](https://github.com/Shantanum0701/Assignment)
 ## Technologies Used
 **Frontend:**
 * React.js (Vite)
