@@ -2,12 +2,6 @@
 
 A full-stack web application designed to help users easily create, preview, and download professional marriage biodatas. This project allows users to input their personal, family, and professional details to generate beautifully formatted biodata templates.
 
-## Live Demo Link
-*[Add your Vercel or Netlify link here after deployment]*
-
-## Project Screenshots
-*[Add some screenshots of your application here. You can capture them and upload to your repository, then link them like this: `![Screenshot](link)`]*
-
 ## Technologies Used
 **Frontend:**
 * React.js (Vite)
