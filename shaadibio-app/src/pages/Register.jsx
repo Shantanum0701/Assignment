@@ -7,10 +7,35 @@ const Register = () => {
     const [email, setEmail] = useState('');
     const [password, setPassword] = useState('');
 
-    const handleRegister = (e) => {
+    const [error, setError] = useState('');
+    const [loading, setLoading] = useState(false);
+
+    const handleRegister = async (e) => {
         e.preventDefault();
+        setError('');
+
         if (name && email && password) {
-            navigate('/dashboard');
+            setLoading(true);
+            try {
+                // Remove axios and use fetch to avoid needing a new dependency right now
+                const response = await fetch('https://assignment-ah2p.onrender.com/api/auth/register', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ name, email, password })
+                });
+
+                const data = await response.json();
+
+                if (response.ok) {
+                    navigate('/dashboard');
+                } else {
+                    setError(data.error || 'Registration failed');
+                }
+            } catch (err) {
+                setError('Failed to connect to the server');
+            } finally {
+                setLoading(false);
+            }
         }
     };
 
@@ -22,6 +47,7 @@ const Register = () => {
                     <p className="mt-2 text-center text-sm text-gray-600">
                         Start building your perfect biodata today.
                     </p>
+                    {error && <p className="mt-2 text-center text-sm text-red-600 font-medium">{error}</p>}
                 </div>
                 <form className="mt-8 space-y-6" onSubmit={handleRegister}>
                     <div className="rounded-md space-y-4">
