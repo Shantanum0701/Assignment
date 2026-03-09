@@ -39,3 +39,4 @@ The application is built using a modern MERN (MongoDB, Express, React, Node.js) 
    * The data is processed and sent via HTTP requests to the backend API.
    * The backend validates and stores the document in a MongoDB NoSQL database.
    * Users can view their generated biodatas via the responsive template engine on the frontend.
+"# Assignment" 
